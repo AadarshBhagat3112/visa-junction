@@ -1,0 +1,189 @@
+
+  {
+  "USA": {
+    "general": [
+      "The Applicant should have a passport valid for at least six months from the desired date of entry. The validity of the visa issued will in no case extend the validity of the passport.",
+      "One passport-size photograph (see specifications above).",
+      "A Completed and signed Visa Application Form online: DS-160.",
+      "Birth certificate and, if applicable, parents' valid visas (for children's applications).",
+      "A printout of an Appointment confirmation.",
+      "If you are employed, carry a letter from employer detailing your position, salary, how long you have been employed with the company; the period of authorized vacation; and the purpose of your U.S. trip.",
+      "Income Tax Returns for the last three (3) years.",
+      "Itemised Bank statements and other documents to show the assets of the Applicant (if any) is needed.",
+      "If the Applicant is in Government Service or with the Armed Forces, a No Objection Letter or Certificate and sanctioned Leave Letter is needed.",
+      "Dependents joining their spouse on-board ship need to carry their original marriage certificate and entire wedding photo album along with the spouse's visa copy.",
+      "In the event of having a Sponsor the following documents are required of him/her:",
+      "It is also helpful to carry evidence of how the trip will be financed along with letters of deputation, invitation or sponsorship.",
+      "An Affidavit of Support (Form I-134) from the Sponsor.",
+      "06 Months Bank statements.",
+      "Employment Letter.",
+      "Copies of the Passport (along with the visa pages) of the Relative in the United States.",
+      "Documents to show the Sponsor's legal status in the United States.",
+      "For parents visiting a child resident in the U.S."
+    ],
+    "sections": {
+      "If child is an Indian citizen.": [
+        "Child's original birth certificate.",
+        "Photocopy of all pages of child's passport.",
+        "Where the U.S. visa of child has expired, photocopy of the renewed petition required.",
+        "Where child is a legal permanent resident in USA, photocopy of the green card (front and back) is required.",
+        "The US Department of Homeland Security's Bureau of Citizenship and Immigration Services (BCIS) inspector at the port of entry decides your length of stay in the United States."
+      ],
+      "Important notes:": [
+        "You are strongly recommended to keep photocopies of your passport's data pages and of the US visa. A US non-immigrant visa is a valuable document. Inform the US Embassy/Consulate from where your visa was issued immediately if you have lost your passport. You would need to obtain a new non-immigrant visa. At the time of your re-interview please present the Police First Incident Report (FIR) from the Police precinct where the passport was lost in India or overseas as well as a photocopy of the lost Passport and valid US visa, if possible.",
+        "If you have been denied a US non-immigrant visa under Section 214(b), you may schedule a new appointment. You must demonstrate a significant change in your circumstances or present compelling new evidence to an adjudicating Consular Officer at a subsequent interview in order to be granted a visa. There is no limitation on the number of times you may apply for a non-immigrant visa."
+      ]
+    }
+  },
+
+  "UK": {
+  "general": [
+    "Tourist visa required for Indian nationals.",
+    "Applicants must apply online using the official UK Government Visa Application portal.",
+    "Biometric enrollment appointment at VFS Global is mandatory.",
+    "Valid passport with at least 6 months validity and minimum 2 blank pages.",
+    "Recent passport-size photograph as per UKVI specifications.",
+    "Travel itinerary including hotel booking and return flight tickets.",
+    "Covering letter stating purpose of travel, duration, and applicant’s profile.",
+    "Proof of financial means (bank statement of last 6 months with sufficient funds).",
+    "Income Tax Returns/Form 16 for last 3 years.",
+    "Travel insurance for the entire duration of stay."
+  ],
+  "sections": {
+    "1. If Employed": [
+      "Employment letter stating designation, joining date, leave approval, and salary.",
+      "Salary slips of last 3 months.",
+      "Employee ID card copy (optional)."
+    ],
+    "2. If Self Employed": [
+      "Business registration certificate (GST/Shop Act/Company PAN, etc.).",
+      "Business bank statement for the last 6 months.",
+      "Income Tax Returns of business for last 3 years."
+    ],
+    "3. If Student": [
+      "Bonafide certificate from school/college.",
+      "ID card of the educational institution.",
+      "Leave approval letter (if applicable)."
+    ],
+    "4. If Visiting Family/Friends in UK": [
+      "Invitation letter from the host in the UK.",
+      "Proof of legal residency of the host (copy of passport, BRP, or utility bill).",
+      "Relationship proof between applicant and host (optional but recommended)."
+    ],
+    "5. If Sponsored": [
+      "Sponsorship letter from UK sponsor.",
+      "Sponsor’s financial documents: Bank statement (last 6 months), payslips, and tax returns.",
+      "Sponsor’s ID proof and residence permit copy."
+    ]
+  }
+}
+,
+  "Canada": {
+    "general": [
+      "Original Passport with at least 6 months validity and minimum 3 blank pages + all old passports if any.",
+      "Colour Passport 1st and last page copy.",
+      "Online Visa Application form.",
+      "1 recent colour photograph.",
+      "Hotel confirmation with Tour Itinerary and air ticket.",
+      "Personal Covering letter (For Employed - Plain paper / Self-Employed - Letterhead).",
+      "Original updated Bank Statements with sufficient bank balance (last 6 months).",
+      "Income Tax Returns/Form 16 for last 3 years.",
+      "Supporting Financial Documents such as Fixed Deposits, Property Investments, Other Investments etc. (Optional).",
+      "If any country has refused your visa, please provide the refusal letter."
+    ],
+    "sections": {
+      "1. If Employed": [
+        "Original Leave sanctioned certificate with company seal and signature.",
+        "Last 03 months salary slip."
+      ],
+      "2. If Self Employed": [
+        "Business Registration License / MOA / Partnership deed.",
+        "Company’s updated bank statement of last 4 months With bank seal & signature.",
+        "Company’s IT returns for last 3 years."
+      ],
+      "3. If Retired": [
+        "Proof of retirement like pension book, bank statement of last 4 months With bank seal & signature etc."
+      ],
+      "4. If Student": [
+        "School / College / Institute ID Card.",
+        "Bonafide certificate."
+      ],
+      "5. If Minor (Proof of Relationship)": [
+        "Birth Certificate.",
+        "No Objection Certificate from the parents / non-accompanying parent on Rs 100/- stamp paper.",
+        "ID proof of parent like passport or PAN card."
+      ],
+      "6. If visiting friend or relative": [
+        "Invitation letter.",
+        "Inviter’s ID proof like Passport or Resident Permit.",
+        "Address proof like any Electricity bill, any Utility bill etc."
+      ],
+      "7. If Sponsored": [
+        "Sponsorship letter.",
+        "Sponsor’s national ID proof like Passport, PAN card or Resident permit.",
+        "Updated bank statement of last 6 months.",
+        "Income tax returns of last 3 years."
+      ],
+      "8. For Business Visa": [
+        "Invitation letter from host Company stating purpose of trip, business details etc.",
+        "Covering letter from Indian company on company letterhead."
+      ]
+    }
+  }
+,
+  "Germany": {
+  "general": [
+    "Completed and signed Schengen visa application form filled via VIDEX, including barcodes.",
+    "Signed declaration of True and Complete Information.",
+    "Signed declaration of travel with valid medical insurance.",
+    "Valid passport issued within the last 10 years, with at least 3 months’ validity beyond return date and 2 blank pages.",
+    "Copy of biometric and address page of the passport.",
+    "One biometric passport photo (35x45mm, white background, 70–80% face coverage, not older than 6 months).",
+    "Personal covering letter and proof of intended means of transport and itinerary.",
+    "Certificate of booking or travel itinerary from travel agency.",
+    "Proof of accommodation: hotel bookings, rental agreement, or invitation from a host (with ID and address proof).",
+    "Flight reservation.",
+    "Overseas travel medical insurance valid for Schengen countries with coverage of at least €30,000 from an approved Indian provider.",
+    "Proof of civil status (if applicable): marriage certificate, divorce decree, birth certificates of children, death certificate of spouse."
+  ],
+  "sections": {
+    "1. If Sponsored": [
+      "Sponsor letter with sponsor’s passport copy and address proof.",
+      "Sponsor’s bank statement for last 3 months (bank stamped, no passbook).",
+      "Marriage certificate (if sponsor is spouse), or birth certificate (if sponsor is parent).",
+      "If sponsor is in Germany/EU: copy of German residence permit, and if applicable, a formal obligation letter (Verpflichtungserklärung).",
+      "If sponsored by Indian/German company: company ITR for last 3 years and sponsor letter."
+    ],
+    "2. If Employed": [
+      "Pay slips for last 3 months.",
+      "Employment contract.",
+      "Leave sanction letter from employer.",
+      "Applicant's personal bank statements for last 3 months (stamped).",
+      "Income tax return acknowledgments for last 2 years or Form 16."
+    ],
+    "3. If Self-Employed": [
+      "Company registration certificate with GST number (if based in India).",
+      "ITR acknowledgment for last 2 years or Form 16.",
+      "Personal bank statements for last 3 months (stamped)."
+    ],
+    "4. If Retired": [
+      "Pension statements for last 3 months.",
+      "Proof of income from property or business.",
+      "Personal bank statements for last 3 months (stamped)."
+    ],
+    "5. If Student": [
+      "Enrollment certificate from school/college.",
+      "No objection certificate from the institution.",
+      "Bank statements for last 3 months (if over 18, or parent’s if dependent)."
+    ],
+    "6. If Minor": [
+      "Visa application and declarations signed by both parents.",
+      "Birth certificate of the child.",
+      "Passport copies of both parents.",
+      "If one parent is not present: court order or death certificate OR notarized consent letter with passport copy of non-present parent.",
+      "If child travels alone: notarized consent from both parents or legal guardians."
+    ]
+  }
+}
+
+}

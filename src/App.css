@@ -1,0 +1,132 @@
+.back{
+    background-color: #00494d !important;
+}
+.visa-section-header {
+  background-color: #e8f3f1; /* subtle light background for contrast */
+  padding: 40px 0;
+ 
+}
+
+.visa-heading {
+  text-align: center;
+  color: #2F5249;
+  font-size: 2.25rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+.visa-box strong {
+  font-size: 16px;
+  color: #2F5249;
+  display: block;
+  margin-top: 20px;
+}
+
+.tdac-image {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  max-height: 500px; /* Adjust this as needed */
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+/* .container {
+  max-width: 100%;
+  padding: 0 15px;
+} */
+
+.carousel-inner {
+  max-height: 500px;
+  overflow: hidden;
+}
+
+.navbar-brand {
+  margin-left: 10px;
+}
+.back a:hover {
+  color: #F9A825;
+}
+.back a {
+  color: #ffffff;
+  font-weight: 500;
+}
+.card{
+    width: 18rem !important;
+}
+.dropdown {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.touristBackground{
+      background-color: #E6F2F3;
+}
+h5 {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+footer a:hover {
+  color: #F9A825 !important;
+  text-decoration: underline;
+}
+
+.card:hover {
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+  transform: translateY(-4px);
+  transition: all 0.3s ease;
+}
+
+
+footer {
+background-color: #121212; 
+color: #CCCCCC; 
+                  
+  padding: 40px 0;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+}
+footer h5 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #FFFFFF;
+  margin-bottom: 20px;
+}
+
+footer p,
+footer a,
+footer li {
+  color: #CCCCCC;
+  margin-bottom: 8px;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: #F9A825;                     /* Golden hover color from your logo */
+  text-decoration: underline;
+}
+
+footer .container {
+  max-width: 1200px;
+}
+
+footer hr {
+  border-top: 1px solid #444;
+  margin-top: 30px;
+  margin-bottom: 15px;
+}
+
+footer .text-center small {
+  color: #999;
+}
+
+@media (max-width: 768px) {
+  footer .row > div {
+    margin-bottom: 20px;
+  }
+}
+footer {
+  border-top: 3px solid #F9A825; /* Thin and elegant golden accent */
+}
